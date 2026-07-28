@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "mymap-myset", "mymap-myset.vcxproj", "{E3ED50E2-45CA-43EC-8DF0-48C541FF9900}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E3ED50E2-45CA-43EC-8DF0-48C541FF9900}.Debug|x64.ActiveCfg = Debug|x64
+		{E3ED50E2-45CA-43EC-8DF0-48C541FF9900}.Debug|x64.Build.0 = Debug|x64
+		{E3ED50E2-45CA-43EC-8DF0-48C541FF9900}.Debug|x86.ActiveCfg = Debug|Win32
+		{E3ED50E2-45CA-43EC-8DF0-48C541FF9900}.Debug|x86.Build.0 = Debug|Win32
+		{E3ED50E2-45CA-43EC-8DF0-48C541FF9900}.Release|x64.ActiveCfg = Release|x64
+		{E3ED50E2-45CA-43EC-8DF0-48C541FF9900}.Release|x64.Build.0 = Release|x64
+		{E3ED50E2-45CA-43EC-8DF0-48C541FF9900}.Release|x86.ActiveCfg = Release|Win32
+		{E3ED50E2-45CA-43EC-8DF0-48C541FF9900}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {340B81BA-80E0-4E57-B5DD-CE840A646BAF}
+	EndGlobalSection
+EndGlobal
